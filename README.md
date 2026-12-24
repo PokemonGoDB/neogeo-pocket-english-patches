@@ -33,7 +33,7 @@ happened. A save state or screenshot helps.
 
 ## See also
 
-- [swanrevival.com/neogeo-pocket](https://swanrevival.com/neogeo-pocket/), which tracks every Neo Geo Pocket and Neo Geo Pocket Color game and who is translating what
+- [retroretold.com/neogeo-pocket](https://retroretold.com/neogeo-pocket/), which tracks every Neo Geo Pocket and Neo Geo Pocket Color game and who is translating what
 - [Neo Geo Pocket claims](https://github.com/PokemonGoDB/neogeo-pocket-claims)
 - [WonderSwan English patches](https://github.com/PokemonGoDB/wonderswan-english-patches)
 - [Game Boy English patches](https://github.com/PokemonGoDB/gameboy-english-patches)
